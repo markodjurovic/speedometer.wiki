@@ -13,6 +13,6 @@ List of components:
 * 1 × Magnet AlNiCo500 4x19mm Inductors
 * 1 × Power Supply 5V 1A 
 
+Schematics:
 
-* kk
-* mmm
+[Fritzing schematics](http://www.mediafire.com/download/wquqwb459oo6tn5/speedo.fzz)
